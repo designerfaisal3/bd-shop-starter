@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: "Inter Variable";
+  --font-bangla: "Hind Siliguri";
+}
+
+@theme {
+  --font-sans: "Inter Variable", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+}
+
+html:lang(bn) body {
+  font-family: "Hind Siliguri", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: #faf8f5;
+  color: #1c1917;
+}
+
+::selection {
+  background: #fcd34d;
+}
